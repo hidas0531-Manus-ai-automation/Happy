@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ad Controller</string>
+    <string name="service_label">Ad Controller Accessibility</string>
+    <string name="title">Ad Network Controller</string>
+    <string name="hint_network">Paste ad network ID / package</string>
+    <string name="btn_start">AUTO-RUN: OFF</string>
+    <string name="btn_stop">AUTO-RUN: ON — TAP TO STOP</string>
+    <string name="status_stopped">Status: Stopped</string>
+    <string name="status_running">Status: Running — interacting every 5s</string>
+    <string name="status_waiting_service">Status: ON — enable Accessibility Service for Ad Controller</string>
+    <string name="status_enable_accessibility">Accessibility Service enable karo, phir app me wapas aao</string>
+</resources>
